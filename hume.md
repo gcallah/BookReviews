@@ -166,3 +166,5 @@ and historians of economic thought.
 Robbins, L. (2007).
 An essay on the nature and significance of economic science.
 Auburn, Ala: Mises Inst.
+
+Related: [my course in the History of Economic Thought](https://gcallah.github.io/HistoryOfEconomicThought/)

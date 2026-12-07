@@ -100,7 +100,7 @@ wonders what he would have thought of a proposal to take all of *his* property
 from him, since then he would *really* get busy writing.
 
 In discussing Hume's ideas on price formation, the authors write:
-"Hume makes plain that, while prices fluctuate because of supply and demand,
+"Hume makes plain that, while prices fluctuate because of [supply and demand](https://gcallah.github.io/macroeconomics/lectures/chapter04.html),
 the core or long-standing price is governed by the costs of production..."
 (148) Here, it is hard to know if they are just *mentioning* Hume's
 mistake, since their "makes plain" seems to indicate they actually believe it.
@@ -142,7 +142,7 @@ stupid and pampered luxury, without spirit, ambition, or enjoyment" (199).
 
 The last chapter sums up the case for Hume as a significant figure in the
 history of economic thought. The authors document at length his influence on
-Adam Smith (with whom Hume became a close friend), as well as on such modern
+[Adam Smith](https://gcallah.github.io/HistoryOfEconomicThought/lectures/adam-smith.html) (with whom Hume became a close friend), as well as on such modern
 figures as F.A. Hayek, James Buchanan, John Maynard Keynes, Paul Samuelson,
 Amartya Sen, Vernon Smith, and Paul Krugman.
 
